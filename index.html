@@ -1,346 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XQVJ0KZWR6"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6P0WQXTVQW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-6P0WQXTVQW');
+    </script>
 
-  gtag('config', 'G-XQVJ0KZWR6');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exposed News | Global Investigative Journal & Cultural Exposés</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <title>Personal Injury Lawyer Near You | Brooklyn's Trusted Legal Connection</title>
+    
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
     <style>
         :root {
-            --primary: #c62828;
-            --dark: #0a0a0a;
-            --white: #ffffff;
-            --gray-bg: #f9f9f9;
-            --text: #2d3436;
-            --muted: #636e72;
-            --transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+            --primary: #1A1A1A; /* Charcoal */
+            --secondary: #D4AF37; /* Burnished Gold */
+            --accent: #F4F4F4; /* Light Grey */
+            --white: #FFFFFF;
+            --text: #333333;
+            --text-light: #666666;
         }
 
+        /* --- Global Reset --- */
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Inter', sans-serif; line-height: 1.8; color: var(--text); background: var(--white); overflow-x: hidden; }
-        .container { max-width: 1300px; margin: 0 auto; padding: 0 40px; }
-        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--dark); line-height: 1.2; }
+        body { font-family: 'Libre Franklin', sans-serif; color: var(--text); line-height: 1.8; background: var(--white); scroll-behavior: smooth; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary); font-weight: 700; line-height: 1.2; }
+        a { text-decoration: none; color: var(--secondary); transition: 0.3s; }
+        a:hover { color: var(--primary); }
 
-        /* --- NAVIGATION --- */
-        header { 
-            background: rgba(255, 255, 255, 0.95); 
-            backdrop-filter: blur(10px); 
-            padding: 20px 0; 
-            border-bottom: 3px solid var(--primary); 
-            position: sticky; 
-            top: 0; 
-            z-index: 1000; 
-        }
-        nav { display: flex; justify-content: space-between; align-items: center; }
-        .logo img { height: 50px; }
-        .nav-links { list-style: none; display: flex; gap: 30px; }
-        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 800; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; }
-        
-        /* --- HERO --- */
-        .hero { padding: 120px 0; background: linear-gradient(135deg, #fff 0%, #f4f4f4 100%); }
-        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-        .hero-text h1 { font-size: 4rem; margin-bottom: 20px; }
-        .btn { display: inline-block; padding: 18px 40px; background: var(--dark); color: #fff; text-decoration: none; font-weight: 800; border-radius: 2px; transition: var(--transition); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; }
-        .btn:hover { background: var(--primary); transform: translateY(-3px); }
-
-        /* --- SECTION BOXES --- */
-        .section { padding: 100px 0; border-bottom: 1px solid #eee; }
-        .section-alt { background: var(--gray-bg); }
-        .investigation-block { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 80px; }
-        .investigation-block.reverse { direction: rtl; }
-        .investigation-block.reverse .text-content { direction: ltr; }
-        .investigation-img { width: 100%; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); border: 1px solid #ddd; }
-        
-        .kw-link { color: var(--primary); font-weight: 800; text-decoration: underline; }
-        
-        /* --- ICON GRIDS --- */
-        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 50px; }
-        .feature-item { padding: 40px; background: #fff; border: 1px solid #eee; border-top: 5px solid var(--primary); transition: var(--transition); }
-        .feature-item:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
-        .feature-item svg { width: 50px; height: 50px; fill: var(--primary); margin-bottom: 20px; }
-        .feature-item h4 { margin-bottom: 15px; font-size: 1.4rem; }
-
-        /* --- DATA SECTION --- */
-        .data-strip { background: var(--dark); color: #fff; padding: 80px 0; text-align: center; }
-        .data-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-        .data-card h2 { color: var(--primary); font-size: 3rem; margin-bottom: 10px; }
-        .data-card p { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: #888; }
-
-        /* --- FOOTER --- */
-        footer { background: var(--dark); color: #888; padding: 100px 0 40px; }
-        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 50px; }
-        .footer-logo img { height: 50px; filter: none; margin-bottom: 20px; display: block; }
-        .footer-grid h4 { color: var(--white); margin-bottom: 20px; font-size: 1rem; text-transform: uppercase; }
-        .footer-grid ul li a { color: #888; text-decoration: none; transition: var(--transition); }
-        .footer-grid ul li a:hover { color: var(--primary); }
-        
-        .reveal { opacity: 0; transform: translateY(30px); transition: 0.8s ease-out; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .section { padding: 100px 0; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s all ease; }
         .reveal.active { opacity: 1; transform: translateY(0); }
 
-        @media (max-width: 992px) {
-            .hero-grid, .investigation-block, .data-grid { grid-template-columns: 1fr; }
-            .hero-text h1 { font-size: 2.5rem; }
+        /* --- Header & Navigation --- */
+        header { background: var(--white); border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 1000; padding: 15px 0; }
+        .nav-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo img { height: 50px; }
+        .nav-links a { margin-left: 25px; font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); }
+        .nav-links a:hover { color: var(--secondary); }
+
+        /* --- Hero Section --- */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=2000') no-repeat center/cover;
+            height: 80vh; display: flex; align-items: center; text-align: center; color: var(--white);
+        }
+        .hero h1 { color: var(--white); font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.3rem; max-width: 800px; margin: 0 auto 30px; font-weight: 300; }
+        .btn-gold { background: var(--secondary); color: var(--primary); padding: 15px 40px; font-weight: 700; border-radius: 4px; display: inline-block; text-transform: uppercase; letter-spacing: 1px; }
+        .btn-gold:hover { background: var(--white); transform: translateY(-3px); }
+
+        /* --- Important Note / Disclaimer --- */
+        .important-note { background: var(--accent); padding: 40px; border-left: 10px solid var(--secondary); margin: 50px auto; position: relative; z-index: 10; max-width: 1000px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .important-note h3 { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .important-note i { color: var(--secondary); }
+
+        /* --- Grid Layouts --- */
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .feature-card { padding: 40px; background: var(--white); border: 1px solid #eee; transition: 0.4s; border-radius: 8px; }
+        .feature-card:hover { border-color: var(--secondary); box-shadow: 0 15px 30px rgba(0,0,0,0.05); }
+        .feature-card i { font-size: 2.5rem; color: var(--secondary); margin-bottom: 20px; display: block; }
+        .feature-card h3 { margin-bottom: 15px; font-size: 1.5rem; }
+
+        /* --- Split Content --- */
+        .split { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; margin-bottom: 100px; }
+        .split img { width: 100%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.15); }
+        .split-text h2 { font-size: 2.5rem; margin-bottom: 25px; }
+
+        /* --- Testimonials --- */
+        .testimonials { background: var(--primary); color: var(--white); text-align: center; }
+        .testimonials h2 { color: var(--white); margin-bottom: 50px; }
+        .testi-flex { display: flex; gap: 40px; justify-content: center; flex-wrap: wrap; }
+        .testi-item { flex: 1; min-width: 300px; background: rgba(255,255,255,0.05); padding: 40px; border-radius: 12px; font-style: italic; position: relative; }
+        .testi-item h3 { color: var(--secondary); margin-top: 25px; font-style: normal; }
+
+        /* --- Blog --- */
+        .blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 50px; }
+        .blog-card { background: var(--white); border-radius: 8px; overflow: hidden; border: 1px solid #eee; }
+        .blog-card img { width: 100%; height: 200px; object-fit: cover; }
+        .blog-card-body { padding: 25px; }
+        .blog-card-body h4 { margin-bottom: 15px; font-size: 1.1rem; }
+
+        /* --- Footer --- */
+        footer { background: #111; color: #aaa; padding: 80px 0 20px; border-top: 4px solid var(--secondary); }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 50px; margin-bottom: 50px; }
+        .footer-col h2, .footer-col h3, .footer-col h4 { color: var(--white); margin-bottom: 20px; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+        .footer-col ul { list-style: none; }
+        .footer-col ul li { margin-bottom: 12px; }
+        .footer-col ul li a { display: flex; align-items: center; gap: 10px; color: #ccc; font-size: 0.9rem; }
+        .footer-col ul li a i { color: var(--secondary); font-size: 0.8rem; }
+        .footer-col ul li a:hover { color: var(--secondary); transform: translateX(5px); }
+        .footer-bottom { border-top: 1px solid #222; padding-top: 30px; text-align: center; font-size: 0.8rem; }
+
+        /* --- Responsive --- */
+        @media (max-width: 968px) {
+            .split { grid-template-columns: 1fr; text-align: center; gap: 40px; }
+            .hero h1 { font-size: 2.2rem; }
+            .split.reverse { flex-direction: column-reverse; display: flex; }
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <nav>
-                <a href="#" class="logo"><img src="https://exposednews.co.uk/wp-content/uploads/2026/01/EN.png" alt="Exposed News"></a>
-                <ul class="nav-links">
-                    <li><a href="#intro">The Mission</a></li>
-                    <li><a href="#investigations">Investigations</a></li>
-                    <li><a href="#methodology">Methodology</a></li>
-                    <li><a href="https://exposednews.co.uk/about/">About</a></li>
+<header>
+    <div class="container nav-flex">
+        <a href="https://personalinjurylawyernearyou.com/" class="logo">
+            <img src="https://personalinjurylawyernearyou.com/wp-content/uploads/2026/03/PILNY_Logo.png" alt="Personal Injury Lawyer Near You">
+        </a>
+        <nav class="nav-links">
+            <a href="https://personalinjurylawyernearyou.com/">Home</a>
+            <a href="https://personalinjurylawyernearyou.com/practice-areas/">Practice Areas</a>
+            <a href="https://personalinjurylawyernearyou.com/locations/">Locations</a>
+            <a href="tel:+19179207751" style="color: var(--secondary);"><i class="fas fa-phone"></i> 917-920-7751</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h1>Injured in an Accident? Get Help From a <a href="https://personalinjurylawyernearyou.com/" style="color: var(--secondary);">Personal Injury Lawyer Near You</a></h1>
+        <p>Connecting Brooklyn Injury Victims with Trusted Attorneys Who Deliver Results.</p>
+        <a href="https://personalinjurylawyernearyou.com/contact-us/" class="btn-gold">Get Connected Now</a>
+    </div>
+</section>
+
+<!-- SECTION 1: HOW WE HELP -->
+<section class="section">
+    <div class="container">
+        <div class="split reveal">
+            <div class="split-text">
+                <h2>How We Help You Find the Right Personal Injury Lawyer</h2>
+                <p>Searching for the right lawyer can be confusing and time-consuming, especially when you’re dealing with an injury. Our platform simplifies the process by connecting you with attorneys who focus on your specific type of case.</p>
+                <p>Whether you're in Downtown Brooklyn or Bay Ridge, finding a reliable <a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/">Personal Injury Lawyer in Brooklyn</a> shouldn't be your second accident. We help match you with professionals who understand local laws, court systems, and insurance processes.</p>
+            </div>
+            <div class="split-img">
+                <img src="https://personalinjurylawyernearyou.com/wp-content/uploads/2026/02/lawyer-support-1024x682.jpg" alt="Compassionate Legal Support">
+            </div>
+        </div>
+
+        <div class="feature-grid">
+            <div class="feature-card reveal">
+                <i class="fas fa-hand-holding-medical"></i>
+                <h3>Free Case Evaluation</h3>
+                <p>Access no-cost initial case evaluations to understand your standing without any financial risk upfront.</p>
+            </div>
+            <div class="feature-card reveal">
+                <i class="fas fa-door-open"></i>
+                <h3>Access to Experts</h3>
+                <p>Direct entry into a network of high-performing Brooklyn attorneys specializing in diverse injury litigation.</p>
+            </div>
+            <div class="feature-card reveal">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Connections</h3>
+                <p>Our matching algorithm and network ensure you speak with a legal professional in record time.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 2: WHY MATCH MATTERS -->
+<section class="section" style="background: var(--accent);">
+    <div class="container">
+        <div class="split reverse reveal">
+            <div class="split-img">
+                <img src="https://personalinjurylawyernearyou.com/wp-content/uploads/2026/02/right-laywer-personalinjurylawyernearyou.png" alt="The Right Match for Justice">
+            </div>
+            <div class="split-text">
+                <h2>Why the Right Lawyer Match Matters After an Accident</h2>
+                <p>Every injury case is unique. A car crash on the BQE requires a different legal approach than a slip and fall in a retail store. The right match ensures your attorney has the specific "boots-on-the-ground" experience needed for your exact scenario.</p>
+                <p>By using our network, you ensure that your <a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/personal-injury-claim/">Brooklyn Personal Injury claim</a> is handled by someone who understands Kings County courts and the aggressive tactics of New York insurance adjusters.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 3: PRACTICE AREAS -->
+<section id="practice" class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 50px;">Find the Right Personal Injury Lawyer for Your Case</h2>
+        <div class="feature-grid">
+            <div class="feature-card reveal">
+                <i class="fas fa-car-crash"></i>
+                <h3><a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/car-accident-lawyer/">Brooklyn Car Accident Lawyer</a></h3>
+                <p>From minor fender benders to major collisions, get matched with experts who handle claim filing, documentation, and intense insurance negotiations.</p>
+            </div>
+            <div class="feature-card reveal">
+                <i class="fas fa-truck-moving"></i>
+                <h3><a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/truck-accident-lawyer/">Brooklyn Truck Accident Lawyer</a></h3>
+                <p>Truck accidents involve complex regulations and multiple parties. We connect you with attorneys who specialize in commercial vehicle litigation.</p>
+            </div>
+            <div class="feature-card reveal">
+                <i class="fas fa-motorcycle"></i>
+                <h3><a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/motorcycle-accident-lawyer/">Brooklyn Motorcycle Accident Lawyer</a></h3>
+                <p>Riders face unique challenges and insurance bias. Connect with a professional who understands the specific safety and legal nuances of riding in NYC.</p>
+            </div>
+            <div class="feature-card reveal">
+                <i class="fas fa-user-injured"></i>
+                <h3><a href="https://personalinjurylawyernearyou.com/new-york/brooklyn/slip-and-fall-injury-lawyer/">Brooklyn Slip and Fall Injury Lawyer</a></h3>
+                <p>Negligence on property can lead to devastating falls. Get connected with a skilled attorney to evaluate your situation and guide your next steps.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 4: TESTIMONIALS -->
+<section class="section testimonials">
+    <div class="container">
+        <h2>What People Say About Using Our Service</h2>
+        <div class="testi-flex reveal">
+            <div class="testi-item">
+                <p>"I was overwhelmed after my accident. This service matched me with a lawyer who took care of everything. I could finally focus on healing."</p>
+                <h3>Chester L. Akasya</h3>
+            </div>
+            <div class="testi-item">
+                <p>"Fast, professional, and free. They found me a truck accident specialist when I didn't know where to turn. Incredible resource for Brooklynites."</p>
+                <h3>Gerald I. Maverino</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 5: BLOG -->
+<section class="section">
+    <div class="container">
+        <h2 style="text-align: center; margin-bottom: 50px;">Stay Informed With Our Latest Blog Entries</h2>
+        <div class="blog-grid">
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800" alt="Lawyer blog">
+                <div class="blog-card-body">
+                    <h4>Should I Get a Lawyer for a Car Accident? The Honest Answer</h4>
+                    <p>Learn when professional legal help is a necessity and how it impacts your final settlement.</p>
+                </div>
+            </div>
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800" alt="Car accident cost">
+                <div class="blog-card-body">
+                    <h4>How Much Does a Car Accident Lawyer Cost? The Truth No One Tells You</h4>
+                    <p>Breaking down contingency fees and why you shouldn't pay a dime unless you win.</p>
+                </div>
+            </div>
+            <div class="blog-card reveal">
+                <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=800" alt="Brooklyn Guide">
+                <div class="blog-card-body">
+                    <h4>What Is My Brooklyn Car Accident Case Worth? [2026 Guide]</h4>
+                    <p>A deep dive into the factors that determine compensation in the current NYC legal landscape.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION 6: WHY CHOOSE -->
+<section class="section" style="background: var(--accent);">
+    <div class="container reveal">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <h2>Why Choose Personal Injury Lawyer Near You?</h2>
+            <p style="margin: 20px 0 40px;">We believe in transparency and speed. Our mission is to ensure that no injury victim is left without a voice. By acting as your connection hub, we filter through the noise to find you the advocacy you deserve.</p>
+            <h3 style="color: var(--secondary); margin-bottom: 30px;">Free Consultation - No Obligation</h3>
+            <div style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
+                <p><strong><i class="fas fa-map-marker-alt"></i> 423 48th ST Brooklyn, NY, 11220</strong></p>
+                <p><strong><i class="fas fa-envelope"></i> info@personalinjurylawyernearyou.com</strong></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DISCLOSURE AT END -->
+<div class="container">
+    <div class="important-note reveal">
+        <h3><i class="fas fa-exclamation-triangle"></i> Important Disclosure</h3>
+        <p><strong>Personal Injury Lawyer Near You</strong> is not a law firm. We do not provide legal services or advice. Instead, we act as a bridge, helping connect injury victims with experienced, qualified attorneys in their area who can handle their case professionally. We believe every victim deserves elite representation without the stress of the search.</p>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <p>Personal Injury Lawyer Near You is Brooklyn's premier bridge to justice, connecting accident victims with the borough's most capable legal minds.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Practice Areas</h3>
+                <ul>
+                    <li><a href="https://personalinjurylawyernearyou.com/practice-areas/"><i class="fas fa-chevron-right"></i> Car Accidents</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/practice-areas/"><i class="fas fa-chevron-right"></i> Truck Accidents</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/practice-areas/"><i class="fas fa-chevron-right"></i> Motorcycle Injuries</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/practice-areas/"><i class="fas fa-chevron-right"></i> Slip and Fall</a></li>
                 </ul>
-                <a href="https://exposednews.co.uk/about/" class="btn" style="padding: 10px 20px;">Contact Us</a>
-            </nav>
-        </div>
-    </header>
-
-    <section class="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-text reveal">
-                    <h1>Independent News, Exposés, Entertainment Updates and Trending Stories</h1>
-                    <p>Independent reporting, deep-dive investigations, and cultural analysis for the discerning global citizen in 2026.</p>
-                    <a href="#investigations" class="btn">View All Exposés</a>
-                </div>
-                <div class="reveal">
-                    <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=80" alt="Newsroom" class="investigation-img">
-                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="https://personalinjurylawyernearyou.com/"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/locations/"><i class="fas fa-map-marker-alt"></i> Locations</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/about-us/"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/faqs/"><i class="fas fa-question-circle"></i> FAQs</a></li>
+                    <li><a href="https://personalinjurylawyernearyou.com/contact-us/"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Address</h3>
+                <ul>
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> 423 48th St, Brooklyn, NY 11220, USA</a></li>
+                    <li><a href="tel:+19179207751"><i class="fas fa-phone"></i> +1 917-920-7751</a></li>
+                    <li><a href="mailto:info@personalinjurylawyernearyou.com"><i class="fas fa-envelope"></i> Email Us</a></li>
+                </ul>
             </div>
         </div>
-    </section>
-
-    <!-- THE PILLARS OF TRUTH -->
-    <section class="section">
-        <div class="container">
-            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
-                <h2 style="font-size: 2.5rem;">The Pillars of Our Integrity</h2>
-                <p>Ensuring every report meets the highest technical and ethical standards.</p>
-            </div>
-            <div class="feature-grid reveal">
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
-                    <h4>Verified Sourcing</h4>
-                    <p>Every claim is backed by at least three independent primary sources and rigorous documentation checks. Our verification protocol includes cross-referencing metadata, physical document audits, and multi-factor identity confirmation for anonymous whistleblowers.</p>
-                </div>
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
-                    <h4>Zero Bias Mandate</h4>
-                    <p>We strip away partisan rhetoric to focus on raw data, historical context, and technical reality. By employing diverse editorial boards and neutral language algorithms, we ensure our reporting remains an objective mirror of global events.</p>
-                </div>
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M21 10.12h-6.78l2.74-2.82c-2.73-2.7-7.15-2.8-9.88-.1-2.73 2.71-2.73 7.11 0 9.81 2.73 2.71 7.15 2.71 9.88 0 1.36-1.35 2.04-3.12 2.04-4.9h2c0 2.21-.84 4.42-2.51 6.11-3.33 3.31-8.72 3.31-12.06 0-3.33-3.31-3.33-8.67 0-11.97 3.33-3.31 8.72-3.31 12.06 0l2.51-2.58v6.45z"/></svg>
-                    <h4>Technical Review</h4>
-                    <p>Our exposés on tech, climate, and finance undergo a peer-review style audit by subject matter experts. This ensures that complex topics—from quantum cryptography to ecological feedback loops—are presented with absolute technical precision.</p>
-                </div>
-            </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <a href="https://personalinjurylawyernearyou.com/" style="color: white; text-decoration: underline;">Personal Injury Lawyer Near You</a>. All Rights Reserved. Attorney Advertising. Not a law firm.</p>
         </div>
-    </section>
+    </div>
+</footer>
 
-    <!-- INVESTIGATIONS SECTIONS -->
-    <section id="investigations" class="section-alt section">
-        <div class="container">
-            <h2 style="font-size: 3rem; text-align: center; margin-bottom: 80px;" class="reveal">Exposés & Investigations</h2>
+<script>
+    // Reveal animation on scroll
+    window.addEventListener('scroll', reveal);
+    function reveal() {
+        var reveals = document.querySelectorAll('.reveal');
+        for (var i = 0; i < reveals.length; i++) {
+            var windowheight = window.innerHeight;
+            var revealtop = reveals[i].getBoundingClientRect().top;
+            var revealpoint = 150;
+            if (revealtop < windowheight - revealpoint) {
+                reveals[i].classList.add('active');
+            }
+        }
+    }
+    // Run once on load
+    reveal();
+</script>
 
-            <!-- 1. CORPORATE ACCOUNTABILITY -->
-            <div class="investigation-block reveal">
-                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="Corporate" class="investigation-img">
-                <div class="text-content">
-                    <h3>01. Corporate Transparency & Ethics</h3>
-                    <p>Our investigation into corporate accountability explores the intersection of profit and public interest. We deconstruct how major multinational entities navigate global regulations and the impact of their decisions on local economies. By analyzing financial disclosures and internal policy shifts, <a href="https://exposednews.co.uk/" class="kw-link">Exposednews</a> provides a comprehensive look at the ethical frameworks governing modern business. This research involves cross-referencing global trade data with localized social impact studies to ensure a holistic view of the corporate landscape. Our goal is to empower readers with the knowledge required to hold powerful institutions accountable, ensuring that transparency remains a core tenet of international commerce. We look into the supply chain ethics of the 2026 tech boom, tracking the raw material origin to final assembly lines.</p>
-                </div>
-            </div>
-
-            <!-- 2. DIGITAL PRIVACY -->
-            <div class="investigation-block reverse reveal">
-                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80" alt="Digital Privacy" class="investigation-img">
-                <div class="text-content">
-                    <h3>02. The Future of Digital Privacy</h3>
-                    <p>As AI and data harvesting technologies evolve, the concept of individual privacy is undergoing a radical transformation. This exposé dives deep into the mechanisms of digital surveillance and the legislative battles being fought to protect user data. Exposed News tracks the development of encryption standards and the rise of decentralized identity protocols. We speak with cybersecurity experts and policy makers to understand how personal information is valued in the digital economy. Our reporting highlights the delicate balance between technological convenience and the fundamental right to privacy. We reveal the hidden pipelines of information that influence everything from consumer behavior to political discourse in the modern age. Our team audits the latest "privacy-first" hardware to verify if they truly live up to their marketing promises.</p>
-                </div>
-            </div>
-
-            <!-- 3. CLIMATE INNOVATION -->
-            <div class="investigation-block reveal">
-                <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=800&q=80" alt="Climate" class="investigation-img">
-                <div class="text-content">
-                    <h3>03. Renewable Energy Infrastructure</h3>
-                    <p>The global shift toward sustainable energy requires more than just political will; it requires a massive overhaul of physical and digital infrastructure. In this investigation, Exposed News analyzes the scalability of renewable technologies and the challenges of grid modernization. We explore the role of rare-earth minerals in the green transition and the geopolitical tensions surrounding their supply chains. Our analysis provides a technical overview of battery storage breakthroughs and the potential of green hydrogen as a primary fuel source. We bridge the gap between scientific research and public understanding, ensuring that our readers are informed about the technical realities of a carbon-neutral future. Our reporters visit the world's largest solar farms and geothermal plants to bring firsthand technical insights into operational efficiency.</p>
-                </div>
-            </div>
-
-            <!-- 4. URBAN EVOLUTION -->
-            <div class="investigation-block reverse reveal">
-                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="Urban Evolution" class="investigation-img">
-                <div class="text-content">
-                    <h3>04. Smart Cities & Urban Integration</h3>
-                    <p>Urban centers are becoming increasingly integrated with IoT devices and automated management systems. This investigation examines the "Smart City" phenomenon, focusing on how data-driven urban planning affects social equity and resource management. Exposed News investigates the implementation of automated traffic control, energy-efficient building standards, and the integration of public transit systems. We look at the technical challenges of maintaining these massive digital networks and the risks associated with centralized urban control. Our reporting features insights from urban planners who are working to ensure that the cities of the future are not only efficient but also inclusive and resilient. We analyze the cybersecurity vulnerabilities of municipal power grids and the protocols required to prevent large-scale urban disruptions.</p>
-                </div>
-            </div>
-
-            <!-- 5. MEDIA LANDSCAPES -->
-            <div class="investigation-block reveal">
-                <img src="https://images.unsplash.com/photo-1444653305016-3b6103e61831?auto=format&fit=crop&w=800&q=80" alt="Media" class="investigation-img">
-                <div class="text-content">
-                    <h3>05. The Evolution of Independent Media</h3>
-                    <p>In a landscape dominated by conglomerate-owned outlets, independent journalism faces unique technical and financial challenges. This exposé explores the rise of subscription-based models, decentralized publishing platforms, and the role of reader-supported investigative units. Exposed News provides a behind-the-scenes look at the editorial rigors required to maintain independence in a highly polarized environment. We examine the impact of search algorithms and social media distribution on the visibility of independent reports. By analyzing the economic shifts in the news industry, we highlight the importance of diverse media ecosystems for a functioning democracy and public trust. Our technical breakdown of the "Journalism-as-a-Service" model reveals how small outlets can maintain high-end security and global reach through edge computing.</p>
-                </div>
-            </div>
-
-            <!-- 6. ARTIFICIAL INTELLIGENCE -->
-            <div class="investigation-block reverse reveal">
-                <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=800&q=80" alt="AI" class="investigation-img">
-                <div class="text-content">
-                    <h3>06. AI Ethics & Algorithmic Bias</h3>
-                    <p>Artificial Intelligence is no longer a future concept; it is an active force in hiring, lending, and law enforcement. This final investigation by Exposed News deconstructs the algorithms that govern critical social functions. We explore the technical sources of algorithmic bias and the efforts by developers to create "explainable AI." Our reporting features deep dives into neural network training sets and the ethical implications of automated decision-making. We highlight the need for robust regulatory frameworks that can keep pace with rapid technological advancement. Transparency in AI is not just about the code; it's about the values we program into our digital future to ensure human rights. We interview lead engineers from the world's top AI labs to discuss the future of machine-led governance and decentralized oversight.</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- IMPACT BY THE NUMBERS -->
-    <section class="data-strip reveal">
-        <div class="container">
-            <div class="data-grid">
-                <div class="data-card">
-                    <h2>500+</h2>
-                    <p>In-Depth Exposés</p>
-                </div>
-                <div class="data-card">
-                    <h2>2.5M</h2>
-                    <p>Monthly Readers</p>
-                </div>
-                <div class="data-card">
-                    <h2>140+</h2>
-                    <p>Countries Reached</p>
-                </div>
-                <div class="data-card">
-                    <h2>100%</h2>
-                    <p>Human Written</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- THE INVESTIGATIVE LIFECYCLE -->
-    <section id="methodology" class="section">
-        <div class="container">
-            <div class="reveal" style="text-align: center; margin-bottom: 60px;">
-                <h3>Our Investigative Methodology</h3>
-                <p>The rigorous process behind every headline we publish.</p>
-            </div>
-            <div class="feature-grid reveal">
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
-                    <h4>Step 1: Lead Identification</h4>
-                    <p>Whistleblower tips and anomaly detection in public data sets trigger our initial inquiry phase. We use proprietary data crawling tools to spot trends before they hit the mainstream.</p>
-                </div>
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
-                    <h4>Step 2: Evidence Gathers</h4>
-                    <p>Legal requests, field research, and digital forensics are used to build a verifiable evidentiary chain. We maintain a secure "evidence vault" to protect the integrity of our source material.</p>
-                </div>
-                <div class="feature-item">
-                    <svg viewBox="0 0 24 24"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
-                    <h4>Step 3: Legal Scrub</h4>
-                    <p>Our legal team ensures all reporting adheres to international media laws while protecting sensitive sources. This final stage guarantees that our truth-telling is as legally resilient as it is factually sound.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FINAL RICH TEXT SECTION -->
-    <section class="section bg-alt">
-        <div class="container">
-            <div class="reveal">
-                <h3>Technical Excellence in Digital Publishing</h3>
-                <p>Maintaining a platform like Exposed News requires a commitment to both editorial and technical excellence. Our infrastructure is optimized for speed, security, and accessibility, ensuring that our investigations are available to readers regardless of their location or device. We utilize a semantic web approach to ensure that our content is easily discoverable by search engines and AI assistants, while maintaining a human-centric design that prioritizes readability.</p>
-                <p>Our technical stack is built on principles of decentralization and high-redundancy, protecting our archives from digital decay or censorship. By visiting <a href="https://exposednews.co.uk/" class="kw-link">Exposednews.co.uk</a>, you are accessing a repository of knowledge built on the principles of the "Slow News" movement—where accuracy is never sacrificed for the sake of a trending headline. We believe that journalism is a public service that requires constant innovation to counter the rise of misinformation and deep-fakes.</p>
-                <p>Our commitment to EEAT (Experience, Expertise, Authoritativeness, and Trustworthiness) is the foundation of our technical and editorial workflow. From the way we structure our metadata to the credentials of our contributing analysts, every layer of our platform is designed to build and maintain trust in an era of skepticism. We invite our readers to explore the full depth of our technical audits and white papers to understand the mechanics of the world around us.</p>
-            </div>
-            
-            <div class="feature-item reveal" style="margin-top: 40px;">
-                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-                <p><strong>Global perspective with local accountability.</strong> We ensure every investigation meets the highest standards of international journalism. Our network of correspondents spans six continents, providing boots-on-the-ground reality to complement our high-level technical analysis.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div>
-                    <a href="#" class="footer-logo">
-                        <img src="https://exposednews.co.uk/wp-content/uploads/2026/01/EN.png" alt="Exposed News">
-                    </a>
-                    <p>Independent, verified, and responsible digital journalism for the information age. Proudly human-written and legally audited.</p>
-                </div>
-                <div>
-                    <h4>News</h4>
-                    <ul style="list-style: none;">
-                        <li><a href="#investigations">Investigations</a></li>
-                        <li><a href="#investigations">Exposés</a></li>
-                        <li><a href="#">Trending News</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>About</h4>
-                    <ul style="list-style: none;">
-                        <li><a href="https://exposednews.co.uk/about/">Our Team</a></li>
-                        <li><a href="#">Ethical Standards</a></li>
-                        <li><a href="https://exposednews.co.uk/about/">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4>Social</h4>
-                    <ul style="list-style: none;">
-                        <li><a href="https://x.com/exposednewcouk" target="_blank">X (Twitter)</a></li>
-                        <li><a href="https://www.facebook.com/profile.php?id=61583963211635" target="_blank">Facebook</a></li>
-                        <li><a href="https://www.pinterest.com/officialtalkseo/" target="_blank">Pinterest</a></li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div style="margin-top: 80px; border-top: 1px solid #333; padding-top: 40px; font-size: 0.8rem;">
-                <p><strong>Exposed News Headquarters:</strong> 101 Media Lane, London, UK | <strong>Contact:</strong> +44 20 888 000</p>
-                <p style="margin-top: 10px;">&copy; 2026 Exposed News. Human-written independent content. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        const reveal = () => {
-            const reveals = document.querySelectorAll('.reveal');
-            reveals.forEach(el => {
-                const windowHeight = window.innerHeight;
-                const elementTop = el.getBoundingClientRect().top;
-                const elementVisible = 150;
-                if (elementTop < windowHeight - elementVisible) {
-                    el.classList.add('active');
-                }
-            });
-        };
-        window.addEventListener('scroll', reveal);
-        reveal();
-    </script>
 </body>
 </html>
-
